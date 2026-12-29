@@ -3,7 +3,7 @@
   "version": "0.10.2",
   "description": "Idiomatic Svelte wrapper for Takt privacy-friendly analytics",
   "license": "MIT",
-  "author": "VSK Studio",
+  "author": "VSK",
   "type": "module",
   "types": "./dist/index.d.ts",
   "unpkg": "./dist/element/index.js",
